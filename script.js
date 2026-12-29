@@ -67,3 +67,36 @@ setInterval(() => {
     const symbol = symbols[Math.floor(Math.random() * symbols.length)];
     createParticle(symbol);
 }, 1100);
+
+let blownCandles = 0;
+
+function blowCandle(candle) {
+
+    if (candle.classList.contains("blown")) {
+        return;
+    }
+
+    candle.classList.add("blown");
+    blownCandles++;
+
+    if (blownCandles === 1) {
+        document.getElementById("candle-message").innerText =
+            "One candle down! Keep going Taru! 🎀";
+    }
+
+    if (blownCandles === 2) {
+        document.getElementById("candle-message").innerText =
+            "Almost there! Make your wish! ✨";
+    }
+
+    if (blownCandles === 3) {
+        const message = document.getElementById("candle-message");
+
+        message.innerText =
+            "HAPPY BIRTHDAY TARU! 🎉❤️ May all your wishes come true!";
+
+        message.classList.add("wish");
+
+        launchConfetti();
+    }
+}
