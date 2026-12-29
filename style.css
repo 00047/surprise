@@ -184,3 +184,98 @@ button:hover {
         padding: 17px;
     }
 }
+
+.interactive-cake {
+    margin: 45px auto 20px;
+    width: 220px;
+    position: relative;
+    animation: float 2.5s infinite ease-in-out;
+}
+
+.candles {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    height: 65px;
+    align-items: flex-end;
+}
+
+.candle {
+    width: 13px;
+    height: 43px;
+    background: repeating-linear-gradient(
+        45deg,
+        #ff83ad,
+        #ff83ad 5px,
+        #fff 5px,
+        #fff 10px
+    );
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+}
+
+.flame {
+    position: absolute;
+    width: 15px;
+    height: 22px;
+    background: #ffb52e;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    top: -25px;
+    left: -1px;
+    box-shadow: 0 0 15px #ffcc56;
+    animation: flicker 0.5s infinite alternate;
+}
+
+@keyframes flicker {
+    from { transform: rotate(-45deg) scale(1); }
+    to { transform: rotate(-40deg) scale(0.8); }
+}
+
+.candle.blown .flame {
+    display: none;
+}
+
+.cake-top {
+    height: 22px;
+    width: 190px;
+    margin: auto;
+    background: #ffb5d0;
+    border-radius: 50%;
+    border-bottom: 5px solid #e77ca9;
+}
+
+.cake-body {
+    height: 85px;
+    width: 190px;
+    margin: -5px auto 0;
+    background: linear-gradient(#ff9fc4, #f47ba9);
+    border-radius: 8px 8px 22px 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    box-shadow: inset 0 -10px rgba(190, 77, 130, 0.15);
+}
+
+.cake-plate {
+    width: 220px;
+    height: 13px;
+    background: #d8c3ef;
+    border-radius: 50%;
+    margin-top: 3px;
+}
+
+#candle-message {
+    color: #c56c9c;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+#candle-message.wish {
+    color: #d65a91;
+    animation: appear 0.7s ease;
+}
+
