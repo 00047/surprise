@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, Taru 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="floating-decor" id="decor"></div>
+
+    <main class="container">
+
+        <!-- Welcome Screen -->
+        <section class="screen active" id="welcome">
+            <div class="cartoon">🧸</div>
+            <p class="small-text">A little surprise is waiting...</p>
+            <h1>Hey, Taru! 🎀</h1>
+            <p class="description">
+                Someone has prepared something special for you.
+                But first, you have to open it!
+            </p>
+            <button onclick="openGift()">Open Your Surprise 🎁</button>
+        </section>
+
+        <!-- Gift Screen -->
+        <section class="screen" id="gift">
+            <div class="cartoon bounce">🎁</div>
+            <h1>Surpriseee!!</h1>
+            <p class="description">
+                Happy Birthday, Rabi! 🥳
+                <br>
+                Finally, your special day is here!
+            </p>
+            <button onclick="celebrate()">Let's Celebrate! 🎉</button>
+        </section>
+
+        <!-- Celebration Screen -->
+        <section class="screen" id="celebration">
+            <div class="cartoon">🎂</div>
+            <h1>HAPPY BIRTHDAY TARU!</h1>
+            <p class="description">
+                May your life always be full of happiness,
+                laughter and beautiful moments.
+            </p>
+            <div class="cake">🎈 🎂 🎈</div>
+            <button onclick="showLetter()">One Last Thing 💌</button>
+        </section>
+
+        <!-- Letter Screen -->
+        <section class="screen" id="letter">
+            <div class="cartoon">💌</div>
+            <h1>A Little Letter For You</h1>
+
+            <div class="letter-box">
+                <p>
+                    Dear Taru,
+                    <br><br>
+                    Pata nahi 2 months pehle ek online GC mein
+                    milne wali larki kab itni special ban gayi.
+                    😂❤️
+                    <br><br>
+                    Tumhari shararatein, meri tang karna,
+                    tumhara mazaak aur hamari random baatein...
+                    honestly, sab bohat achi lagti hain.
+                    <br><br>
+                    Kabhi kabhi sochta hoon ke online milne
+                    wale log bhi itne apne kaise ban jate hain.
+                    <br><br>
+                    Allah tumhari zindagi ko khushiyon,
+                    kamyabiyon aur sukoon se bhar de.
+                    Tumhari har achi dua qabool ho.
+                    <br><br>
+                    Aur haan! Aaj birthday hai iska matlab
+                    ye nahi ke main tumhein tang karna band
+                    kar dunga. 😂
+                    <br><br>
+                    Hamesha aisi hi pagal, khush-mizaj aur
+                    shararti rehna.
+                    <br><br>
+                    **Happy Birthday, meri pyari behn!** ❤️
+                    <br><br>
+                    From: Your annoying brother 😎
+                </p>
+            </div>
+
+            <h2 class="ending">Stay Blessed, Taru! 🌷</h2>
+            <button onclick="restart()">Replay Surprise ↻</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
